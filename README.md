@@ -9,3 +9,13 @@
 🚀 Building my foundation through hands-on practice.
 
 🎯 My goal is to become a skilled software developer.
+---
+
+## 🛠️ Technologies & Tools
+
+| Technology | Status |
+|---|---|
+| Python | 🌱 Learning |
+| C | 🌱 Learning |
+| Git | 📚 Practising |
+| GitHub | 📚 Practising |
